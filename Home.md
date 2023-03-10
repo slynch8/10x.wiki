@@ -10,4 +10,4 @@
 
 [Big Tasks](https://github.com/slynch8/10x/labels/big%20task)
 
-[Unprioritised](is:issue is:open -label:"Priority 1","Priority 2","Priority 3","Priority 4")
+[Unprioritised](https://github.com/slynch8/10x/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Priority+1%22%2C%22Priority+2%22%2C%22Priority+3%22%2C%22Priority+4%22+)
