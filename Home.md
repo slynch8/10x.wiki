@@ -11,3 +11,5 @@
 [Big Tasks](https://github.com/slynch8/10x/labels/big%20task)
 
 [Unprioritised](https://github.com/slynch8/10x/issues?q=is%3Aissue+is%3Aopen+-label%3A%22Priority+1%22%2C%22Priority+2%22%2C%22Priority+3%22%2C%22Priority+4%22+)
+
+[Sorted by 👍](https://github.com/slynch8/10x/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc)
