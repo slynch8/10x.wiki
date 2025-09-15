@@ -1,6 +1,6 @@
 # Useful Issue Filters
 
-[Current Task List](https://github.com/slynch8/10x/issues?q=is%3Aissue+is%3Aopen+label%3Acurrent_+-label%3Adone)
+[Current Task List](https://github.com/slynch8/10x/issues?q=is%3Aissue+is%3Aopen+label%3Acurrent+-label%3Adone)
 
 [Bugs](https://github.com/slynch8/10x/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
 
