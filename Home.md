@@ -2,6 +2,8 @@
 
 [Current Task List](https://github.com/slynch8/10x/issues?q=is%3Aissue+is%3Aopen+label%3Acurrent+-label%3Adone)
 
+https://github.com/slynch8/10x/issues?q=is%3Aissue%20state%3Aopen%20label%3Anext
+
 [Bugs](https://github.com/slynch8/10x/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
 
 [Priority 1 & 2](https://github.com/slynch8/10x/issues?q=is%3Aissue+is%3Aopen+label%3A%22Priority+1%22%2C%22Priority+2%22+)
