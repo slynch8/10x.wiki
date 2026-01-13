@@ -2,7 +2,7 @@
 
 [Current Task List](https://github.com/slynch8/10x/issues?q=is%3Aissue%20is%3Aopen%20label%3Acurrent%20-label%3A%22done%20(internal)%22%20-label%3A%22done%20(early%20access)%22)
 
-[Next Tasks](https://github.com/slynch8/10x/issues?q=is%3Aissue%20state%3Aopen%20label%3Anext%20-label%3Adone)
+[Next Tasks](https://github.com/slynch8/10x/issues?q=is%3Aissue%20state%3Aopen%20label%3Anext%20-label%3A%22done%20(internal)%22%20-label%3A%22done%20(early%20access)%22)
 
 [Bugs](https://github.com/slynch8/10x/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
 
